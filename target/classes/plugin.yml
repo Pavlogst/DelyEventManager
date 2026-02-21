@@ -1,0 +1,20 @@
+﻿name: DelyEventManager
+version: 0.1
+main: com.delyPlugins.delyEventManager.EventManagerPlugin
+api-version: 1.16
+depend: [PlaceholderAPI]
+
+commands:
+  event:
+    description: Открыть меню скупщика
+    usage: /event
+    aliases: [ev]
+
+  delyEventManager:
+    description: Главная команда плагина
+    usage: "/delyEventManager start %event%"
+    aliases: [delyEvent, dEvents]
+permissions:
+  delyEventManager.admin:
+    description: Allows admin commands
+    default: op

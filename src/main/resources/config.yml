@@ -1,0 +1,39 @@
+﻿# ▌Спасибо за выбор моего плагина!
+# ▌Плагин находится в активной разработке,
+#  поэтому возможны баги. Пожалуйста, сообщайте о них в Telegram.
+# ▌Telegram моей начинающей студии: t.me/delyPlugins
+
+global:
+  countdown: 3600 # сек. до автозапуска следующего ивента
+
+events:
+  event1:
+    eventName: "#E8DCC4✦ Мельница ✦"
+    duration: 360
+
+    placeholders:
+      x: "%delyKeeper_x%"
+      y: "%delyKeeper_y%"
+      z: "%delyKeeper_z%"
+
+    commands_on_start:
+      - "dellykeeper start"
+
+messages:
+  activeEvent:
+    - "#D6C6A8╭─── ◆ #F2E6D0СОБЫТИЕ #D6C6A8◆ ───╮"
+    - "#D9C7A3✦ %eventName% #EDE0C8уже идёт!"
+    - "#CBB892➤ Координаты: #F2E6D0%cordinates%"
+    - "#CBB892➤ Осталось: #F2E6D0%time% #EDE0C8сек."
+    - "#D6C6A8╰────────────────────╯"
+
+  noEvent:
+    - "#D6C6A8╭─── ◇ #F2E6D0ОЖИДАНИЕ #D6C6A8◇ ───╮"
+    - "#EDE0C8✧ Следующий ивент через"
+    - "#F2E6D0➜ %eventDelay% #EDE0C8сек."
+    - "#D6C6A8╰────────────────────╯"
+
+  gpsEvent:
+    - "#D6C6A8╭─── ✦ #F2E6D0GPS #D6C6A8✦ ───╮"
+    - "#CBB892➤ Координаты: #F2E6D0%cordinates%"
+    - "#D6C6A8╰────────────────────╯"
